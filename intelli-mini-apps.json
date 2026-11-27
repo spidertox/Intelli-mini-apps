@@ -1,0 +1,273 @@
+{
+  "name": "Intelli mini apps",
+  "format": 1,
+  "generated": "2026-11-27T10:52:38.652Z",
+  "apps": [
+    {
+      "path": "apps/agy-accounts",
+      "id": "com.intelli.agyaccounts",
+      "name": "Agy Accounts",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Save your Antigravity (agy) logins and switch between them.",
+      "icon": "apps/agy-accounts/icon.png",
+      "package": "dist/com.intelli.agyaccounts-1.0.0.agapp",
+      "sha256": "2d2fb9762bf87730d4d5d83157a949c7114a7f3eb6a9d59a64abb0478d393c8c",
+      "size": 10153,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "storage": {
+          "folders": [
+            {
+              "path": "~/.gemini",
+              "access": "readwrite"
+            }
+          ]
+        }
+      },
+      "updated": "2026-11-27T10:52:38.507Z"
+    },
+    {
+      "path": "apps/devtools",
+      "id": "com.intelli.devtools",
+      "name": "Dev Toolbox",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "HTTP client, WebSocket tester, encoders and hashes, and Intelli MCP tools in one place.",
+      "icon": "apps/devtools/icon.png",
+      "package": "dist/com.intelli.devtools-1.0.0.agapp",
+      "sha256": "fd64fc9f4d1d605f1b2107ab6134afaafdb8ad62536395615f2bef00ab8aab4e",
+      "size": 15127,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "network": {
+          "hosts": [
+            "*"
+          ]
+        },
+        "localhost": {
+          "ports": [
+            3000,
+            5173,
+            8000,
+            8080
+          ]
+        },
+        "clipboard": true,
+        "mcp": {
+          "notes_mcp": {
+            "tools": "*",
+            "ask": true
+          }
+        }
+      },
+      "updated": "2026-11-27T10:52:38.564Z"
+    },
+    {
+      "path": "apps/explorer",
+      "id": "com.intelli.explorer",
+      "name": "Explorer",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Wikipedia, dictionary, currency rates, countries and Hacker News: free APIs, no keys, through Intelli's native network.",
+      "icon": "apps/explorer/icon.png",
+      "package": "dist/com.intelli.explorer-1.0.0.agapp",
+      "sha256": "9f9539618594db48d37b792114fa243af12a6707c4299a71ba4e66ae386601ca",
+      "size": 21262,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "network": {
+          "hosts": [
+            "en.wikipedia.org",
+            "upload.wikimedia.org",
+            "api.dictionaryapi.dev",
+            "ssl.gstatic.com",
+            "open.er-api.com",
+            "countriesnow.space",
+            "flagcdn.com",
+            "hacker-news.firebaseio.com",
+            "thumb.wikimedia.org"
+          ]
+        },
+        "notifications": true,
+        "background": true
+      },
+      "updated": "2026-11-27T10:52:38.581Z"
+    },
+    {
+      "path": "apps/focus",
+      "id": "com.intelli.focus",
+      "name": "Focus",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Pomodoro focus timer: a live countdown notification with Pause and Skip, tasks, history, streaks and reminders that fire even when the app is closed.",
+      "icon": "apps/focus/icon.png",
+      "package": "dist/com.intelli.focus-1.0.0.agapp",
+      "sha256": "150ae52dde961fd69b8d21e3e27747e85893e3ec87ff7aa9692d0681e1e72817",
+      "size": 21852,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "notifications": true,
+        "background": true
+      },
+      "updated": "2026-11-27T10:52:38.596Z"
+    },
+    {
+      "path": "apps/gallery",
+      "id": "com.intelli.gallery",
+      "name": "Gallery",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Browse photos and videos on your phone. Native file access per folder, thumbnails streamed natively.",
+      "icon": "apps/gallery/icon.png",
+      "package": "dist/com.intelli.gallery-1.0.0.agapp",
+      "sha256": "563e1217f05b6b504f81047932eee465b497f7df5631d9e4f219cdf689423de9",
+      "size": 12807,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "storage": {
+          "folders": [
+            {
+              "path": "/sdcard/DCIM",
+              "access": "read"
+            },
+            {
+              "path": "/sdcard/Pictures",
+              "access": "readwrite"
+            }
+          ],
+          "pick": "read"
+        },
+        "camera": true
+      },
+      "updated": "2026-11-27T10:52:38.607Z"
+    },
+    {
+      "path": "apps/habits",
+      "id": "com.intelli.habits",
+      "name": "Habits",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Daily habit tracker with streaks, a 4-week history and a daily reminder.",
+      "icon": "apps/habits/icon.png",
+      "package": "dist/com.intelli.habits-1.0.0.agapp",
+      "sha256": "751b2612d4a5e9e3d322ce7eaddb12d373841c925bd2244a7b926eab93a8086d",
+      "size": 15759,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "notifications": true
+      },
+      "updated": "2026-11-27T10:52:38.618Z"
+    },
+    {
+      "path": "apps/notes",
+      "id": "com.intelli.notes",
+      "name": "Pocket Notes",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Quick markdown notes with pins, reminders, search, sharing and export to your Documents folder.",
+      "icon": "apps/notes/icon.png",
+      "package": "dist/com.intelli.notes-1.0.0.agapp",
+      "sha256": "6fd36db5fd2856e880d9bdce2e84d213c2c8b55aa525cabb1c2cbf880d1e1fa0",
+      "size": 16271,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "notifications": true,
+        "clipboard": true,
+        "storage": {
+          "folders": [
+            {
+              "path": "/sdcard/Documents/PocketNotes",
+              "access": "readwrite"
+            }
+          ]
+        }
+      },
+      "updated": "2026-11-27T10:52:38.629Z"
+    },
+    {
+      "path": "apps/showcase",
+      "id": "com.intelli.showcase",
+      "name": "Showcase",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Tries every Mini Apps feature: native storage, IndexedDB, files, network, cookies, native UI, notifications, reminders, background tasks, threads, permissions, theme and console.",
+      "icon": "apps/showcase/icon.png",
+      "package": "dist/com.intelli.showcase-1.0.0.agapp",
+      "sha256": "6bb7d92768614a1b55ff55409193f855d93f463eac0987b84c350377fe780ef2",
+      "size": 25784,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "network": {
+          "hosts": [
+            "api.github.com",
+            "httpbin.org",
+            "ws.postman-echo.com",
+            "picsum.photos",
+            "*.picsum.photos",
+            "fastly.picsum.photos"
+          ]
+        },
+        "localhost": {
+          "ports": [
+            8080
+          ]
+        },
+        "storage": {
+          "folders": [
+            {
+              "path": "/sdcard/Download",
+              "access": "read"
+            },
+            {
+              "path": "/sdcard/Documents/Showcase",
+              "access": "readwrite"
+            }
+          ],
+          "pick": "read"
+        },
+        "notifications": true,
+        "background": true,
+        "clipboard": true,
+        "camera": true,
+        "mcp": {
+          "notes_mcp": "read"
+        }
+      },
+      "updated": "2026-11-27T10:52:38.640Z"
+    },
+    {
+      "path": "apps/weather",
+      "id": "com.intelli.weather",
+      "name": "Sky",
+      "version": "1.0.0",
+      "version_code": 1000000,
+      "description": "Weather forecast with hourly chart, 7 days, rain alerts in the background and a morning reminder.",
+      "icon": "apps/weather/icon.png",
+      "package": "dist/com.intelli.weather-1.0.0.agapp",
+      "sha256": "8a1af4bf7ef909fdd51f83509c64c7cb28778ea68eb61c66db70b5cd34ce0bd5",
+      "size": 13598,
+      "developer": "KRISHNA (spidertox)",
+      "fingerprint": "12a7e9c208475fed245c42d23ea3df7dcb7005d8a15a7cc69d0e7256648b640f",
+      "permissions": {
+        "network": {
+          "hosts": [
+            "api.open-meteo.com",
+            "geocoding-api.open-meteo.com"
+          ]
+        },
+        "notifications": true,
+        "background": true
+      },
+      "updated": "2026-11-27T10:52:38.652Z"
+    }
+  ]
+}
